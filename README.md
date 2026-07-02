@@ -1,4 +1,5 @@
 OUTPUT OF THE Trade-bot sample chats:
+
 <img width="647" height="229" alt="Screenshot 2026-07-02 210507" src="https://github.com/user-attachments/assets/0a86cc4f-1a9c-4f25-951c-dc2fe8c3d022" />
 
 <img width="614" height="320" alt="Screenshot 2026-07-02 210519" src="https://github.com/user-attachments/assets/0ab69687-a563-4cf4-acd4-2dd435e8fcef" />
